@@ -19,11 +19,14 @@
       </div>
       <div class="tabel-wrap">
         <table>
-          <thead><tr><th>#</th><th>Engineer</th><th>Kelas</th><th>XP</th><th>Badge</th><th>Sektor</th></tr></thead>
+          <thead><tr><th>#</th><th>Engineer</th><th>Kelas</th><th>XP</th><th>Badge</th><th>Sektor</th><th>Hapus</th></tr></thead>
           <tbody id="isi-tabel"></tbody>
         </table>
       </div>
-      <p class="redup" style="font-size:.8rem;margin-top:12px">Peringkat dihitung dari pemain yang pernah masuk di perangkat ini. Untuk leaderboard online satu kelas, hubungkan ke database (mis. Firebase) pada tahap pengembangan berikutnya.</p>
+      <div class="aksi" style="justify-content:flex-start">
+        <button class="btn btn-bahaya" id="hapus-semua">🗑 Hapus Semua Pemain</button>
+      </div>
+      <p class="redup" style="font-size:.8rem;margin-top:12px">Peringkat dihitung dari pemain yang pernah masuk di perangkat ini. Ketuk 🗑 untuk menghapus pemain (mis. data uji coba). Untuk leaderboard online satu kelas, hubungkan ke database (mis. Firebase) pada tahap pengembangan berikutnya.</p>
     </section>
   </div>
 
