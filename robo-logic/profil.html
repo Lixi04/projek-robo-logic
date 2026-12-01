@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil &amp; Badge · ROBO-LOGIC</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animasi.css">
+</head>
+<body>
+  <div class="wadah">
+    <header class="bar-atas" id="hud"></header>
+
+    <section class="panel panel-sudut">
+      <h2>🏅 Profil Engineer</h2>
+      <div class="statistik" id="statistik"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Koleksi Badge</h2>
+      <div class="badge-grid" id="badge"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Bintang per Sektor</h2>
+      <div class="tabel-wrap"><table><thead><tr><th>Sektor</th><th>Pilar</th><th>Status</th><th>Bintang</th></tr></thead><tbody id="tabel-sektor"></tbody></table></div>
+    </section>
+
+    <section class="panel">
+      <h2>📊 Data Penelitian</h2>
+      <p class="redup" style="font-size:.88rem">Setiap jawaban (tahap Polya, benar/salah, jumlah percobaan) dicatat otomatis. Guru/peneliti dapat mengekspornya ke CSV untuk dibuka di Excel/SPSS.</p>
+      <div class="aksi" style="justify-content:flex-start">
+        <button class="btn" id="ekspor-saya">⬇ Ekspor Data Saya</button>
+        <button class="btn btn-ungu" id="ekspor-semua">⬇ Ekspor Semua Pemain (Guru)</button>
+        <button class="btn btn-bahaya" id="reset">↺ Reset Progres Saya</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/robot.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/data-soal.js"></script>
+  <script src="js/halaman/profil.js"></script>
+</body>
+</html>

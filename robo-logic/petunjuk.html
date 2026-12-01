@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petunjuk · ROBO-LOGIC</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animasi.css">
+</head>
+<body>
+  <div class="wadah-sempit">
+    <header class="bar-atas" id="hud"></header>
+
+    <section class="panel panel-sudut konten">
+      <h2>📖 Cara Bermain</h2>
+      <ol>
+        <li>Buka <b>Peta Kota</b>, lalu pilih sektor yang sudah terbuka.</li>
+        <li>Baca <b>briefing</b> dan pelajari <b>materi singkat</b> tentang pilar berpikir komputasional.</li>
+        <li>Selesaikan setiap tantangan melalui 4 tahap pemecahan masalah.</li>
+        <li>Kumpulkan XP, bintang, dan badge. Sektor berikutnya akan terbuka.</li>
+        <li>Pulihkan 4 sektor, lalu kalahkan <b>VIRUS-Z</b> di Core AI!</li>
+      </ol>
+    </section>
+
+    <section class="panel konten">
+      <h2>🧭 4 Tahap Pemecahan Masalah</h2>
+      <table>
+        <tr><th>Tahap</th><th>Yang kamu lakukan</th></tr>
+        <tr><td>1 · Pahami Masalah</td><td>Menentukan apa yang diketahui dan apa yang ditanyakan.</td></tr>
+        <tr><td>2 · Rencanakan</td><td>Memilih strategi yang tepat untuk menyelesaikan masalah.</td></tr>
+        <tr><td>3 · Laksanakan</td><td>Menjalankan strategi pada tantangan interaktif.</td></tr>
+        <tr><td>4 · Periksa Kembali</td><td>Mengevaluasi hasil dan merefleksikan cara yang lebih baik.</td></tr>
+      </table>
+    </section>
+
+    <section class="panel konten">
+      <h2>⚡ Sistem Poin</h2>
+      <table>
+        <tr><th>Aksi</th><th>Hasil</th></tr>
+        <tr><td>Tahap 1 &amp; 2 benar di percobaan pertama</td><td>+5 XP masing-masing</td></tr>
+        <tr><td>Tahap 3 benar</td><td>+10 XP (+5 bonus jika langsung benar)</td></tr>
+        <tr><td>Menyelesaikan sektor pertama kali</td><td>+20 XP + badge</td></tr>
+        <tr><td>Membuka petunjuk</td><td>−3 XP</td></tr>
+        <tr><td>Jawaban salah</td><td>Energi BIT-X berkurang 10–20%</td></tr>
+        <tr><td>Energi habis</td><td>Baterai diisi ulang, tantangan diulang dari tahap 1</td></tr>
+      </table>
+      <p>⭐⭐⭐ = maksimal 1 kesalahan · ⭐⭐ = 2–4 kesalahan · ⭐ = lebih dari 4 kesalahan</p>
+    </section>
+
+    <section class="panel konten">
+      <h2>🤖 Perintah BIT-X (Sektor Algoritma)</h2>
+      <ul>
+        <li><b>⬆ MAJU</b>: bergerak 1 kotak ke arah hadap (lihat segitiga di robot).</li>
+        <li><b>↺ KIRI / ↻ KANAN</b>: berputar 90° di tempat.</li>
+        <li><b>🔁 ULANGI n×</b> … <b>⏹ AKHIR ULANGI</b>: mengulang perintah di antaranya sebanyak n kali.</li>
+        <li>Ketuk blok di daftar program untuk menghapusnya.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/robot.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/halaman/statis.js"></script>
+</body>
+</html>

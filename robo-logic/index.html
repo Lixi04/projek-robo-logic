@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROBO-LOGIC · Misi Berpikir Komputasional</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animasi.css">
+</head>
+<body>
+  <div class="tengah-layar">
+    <!-- Splash / loading -->
+    <div id="splash" class="splash">
+      <div class="mengambang" id="splash-robot"></div>
+      <h1 class="judul-game" style="margin-top:14px">ROBO-LOGIC</h1>
+      <div class="subjudul">Misi Berpikir Komputasional</div>
+      <div class="bar-muat"><div></div></div>
+      <div class="teks-muat" id="teks-muat">MENGAKTIFKAN SISTEM…</div>
+    </div>
+
+    <!-- Login -->
+    <div id="login" class="tersembunyi" style="width:min(460px,100%)">
+      <div class="panel panel-sudut naik-muncul">
+        <div style="text-align:center;margin-bottom:12px">
+          <div id="login-robot"></div>
+          <h1 class="judul-game" style="font-size:1.9rem">ROBO-LOGIC</h1>
+          <div class="subjudul">Registrasi Engineer</div>
+        </div>
+        <div id="lanjut-wadah"></div>
+        <form id="form-login" autocomplete="off">
+          <div class="field">
+            <label for="nama">Nama lengkap</label>
+            <input id="nama" maxlength="40" required placeholder="Contoh: Reno Purnomo">
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div class="field">
+              <label for="kelas">Kelas</label>
+              <input id="kelas" maxlength="10" required value="X-1">
+            </div>
+            <div class="field">
+              <label for="absen">No. absen</label>
+              <input id="absen" type="number" min="1" max="60" required placeholder="1–60">
+            </div>
+          </div>
+          <button class="btn btn-primer btn-besar btn-blok" type="submit">⚡ Aktifkan BIT-X</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/robot.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/halaman/index.js"></script>
+</body>
+</html>

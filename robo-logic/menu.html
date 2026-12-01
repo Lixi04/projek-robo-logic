@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Utama · ROBO-LOGIC</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animasi.css">
+</head>
+<body>
+  <div class="wadah">
+    <header class="bar-atas" id="hud"></header>
+
+    <section class="menu-tata">
+      <div class="menu-robot">
+        <div class="balon" id="sapaan"></div>
+        <div class="mengambang" id="robot-besar"></div>
+        <h1 class="judul-game" style="font-size:2.2rem;margin-top:8px">ROBO-LOGIC</h1>
+        <div class="subjudul">Misi Berpikir Komputasional</div>
+      </div>
+
+      <div class="panel panel-sudut garis-pindai">
+        <div class="menu-grid">
+          <a class="btn btn-primer btn-utama" href="peta.html"><span class="ikon">🚀</span> Mulai Misi</a>
+          <a class="btn" href="garasi.html"><span class="ikon">🔧</span> Garasi Robot</a>
+          <a class="btn" href="leaderboard.html"><span class="ikon">🏆</span> Leaderboard</a>
+          <a class="btn" href="profil.html"><span class="ikon">🏅</span> Profil &amp; Badge</a>
+          <a class="btn" href="petunjuk.html"><span class="ikon">📖</span> Petunjuk</a>
+          <a class="btn" href="tentang.html"><span class="ikon">ℹ️</span> Tentang</a>
+          <button class="btn btn-bahaya" id="keluar"><span class="ikon">⏻</span> Keluar</button>
+        </div>
+        <div class="label-kecil">Progres misi</div>
+        <div class="bar-energi"><div id="bar-progres" style="width:0"></div></div>
+        <div class="redup" id="teks-progres" style="font-size:.85rem;margin-top:6px"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/robot.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/halaman/menu.js"></script>
+</body>
+</html>
